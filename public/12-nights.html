@@ -105,4 +105,411 @@
       padding: 7px 14px;
       border-radius: 999px;
       border: 1px solid rgba(29, 78, 99, 0.22);
-      background: rgba(255, 255, 255,
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--ink-deep);
+      transition: all 0.2s ease;
+    }
+
+    .nav-btn:hover {
+      background: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .nav-btn.primary {
+      background: var(--ink-deep);
+      color: #ffffff;
+      border-color: var(--ink-deep);
+    }
+
+    .nav-btn.primary:hover {
+      background: var(--accent-teal);
+      border-color: var(--accent-teal);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 36px;
+      text-align: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-block;
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      color: var(--accent-teal);
+      background: rgba(255, 255, 255, 0.65);
+      border: 1px solid var(--border-soft);
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: clamp(2.3rem, 5.2vw, 3.55rem);
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--ink-deep);
+      margin-bottom: 14px;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.15rem, 2.4vw, 1.45rem);
+      font-weight: 400;
+      color: var(--accent-teal);
+      margin-bottom: 24px;
+    }
+
+    .dates-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface-card);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-soft);
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--ink-deep);
+      margin-bottom: 28px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(29, 78, 99, 0.14);
+    }
+
+    .btn-primary {
+      background: var(--ink-deep);
+      color: #ffffff;
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.82);
+      color: var(--ink-deep);
+      border: 1px solid rgba(29, 78, 99, 0.25);
+    }
+
+    .btn-whatsapp {
+      background: #1f7a5c;
+      color: #ffffff;
+    }
+
+    /* Sections & Cards */
+    section {
+      padding: 22px 0;
+    }
+
+    .card {
+      background: var(--surface-card);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 32px 30px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .card-soft {
+      background: var(--surface-soft);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+    }
+
+    h2 {
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: clamp(1.55rem, 3vw, 2.05rem);
+      font-weight: 500;
+      color: var(--ink-deep);
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    h3 {
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--ink-deep);
+      margin-bottom: 8px;
+    }
+
+    p + p {
+      margin-top: 12px;
+    }
+
+    .feature-list {
+      list-style: none;
+      display: grid;
+      gap: 14px;
+      margin-top: 14px;
+    }
+
+    .feature-list li {
+      position: relative;
+      padding-right: 24px;
+      color: var(--ink-body);
+    }
+
+    .feature-list li::before {
+      content: "•";
+      position: absolute;
+      right: 4px;
+      top: -1px;
+      color: var(--accent-teal);
+      font-size: 1.35rem;
+      line-height: 1.5;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 14px;
+    }
+
+    /* Pricing */
+    .pricing-banner {
+      background: linear-gradient(120deg, rgba(255, 255, 255, 0.82), rgba(232, 246, 250, 0.78));
+      border: 1px solid rgba(39, 120, 142, 0.25);
+      border-radius: var(--radius-md);
+      padding: 16px 20px;
+      margin-bottom: 20px;
+      color: var(--ink-deep);
+      font-weight: 600;
+    }
+
+    .price-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 12px;
+    }
+
+    .price-box {
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .price-amount {
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--ink-deep);
+      margin: 6px 0;
+    }
+
+    .price-note {
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    .benefit-box {
+      margin-top: 18px;
+      padding: 18px 22px;
+      border-radius: var(--radius-md);
+      background: rgba(248, 226, 236, 0.55);
+      border: 1px solid rgba(156, 78, 107, 0.2);
+      color: var(--ink-deep);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 34px;
+      padding: 36px 0 54px;
+      text-align: center;
+      border-top: 1px solid var(--border-soft);
+      background: rgba(255, 255, 255, 0.45);
+      backdrop-filter: blur(8px);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    .footer-copy {
+      margin-top: 18px;
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+    }
+
+    @media (max-width: 720px) {
+      .grid-2,
+      .price-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        padding: 24px 20px;
+      }
+
+      .hero {
+        padding-top: 44px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-link" href="https://www.heart-logic.com">
+        <span>לוגיקת הלב</span>
+      </a>
+      <nav class="nav-actions" aria-label="ניווט ראשי">
+        <a class="nav-btn" href="https://www.heart-logic.com">חזרה לעמוד הראשי</a>
+        <a class="nav-btn" href="#about">על המסע</a>
+        <a class="nav-btn" href="#program">מה מחכה לך</a>
+        <a class="nav-btn primary" href="#registration">להרשמה</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-eyebrow">קורס עומק חווייתי · 12 מפגשים</div>
+      <h1>12 הלילות הקדושים</h1>
+      <p class="hero-subtitle">מסע של התמרה, התבוננות והתעוררות התודעה</p>
+      <div class="dates-pill">25.12.2026 – 5.1.2027</div>
+
+      <div class="hero-cta-group">
+        <a class="btn btn-primary" href="#registration">להרשמה והבטחת מקום</a>
+        <a class="btn btn-secondary" href="#program">לפרטי התוכנית</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="card">
+        <h2>הזמנה למרחב פנימי עמוק בין השנים</h2>
+        <p>
+          הימים שבין חג המולד לתחילת השנה האזרחית נחשבים במסורת הרוחנית והאנתרופוסופית ל"12 הלילות הקדושים" – חלון זמן מיוחד של שקט, התבוננות פנימית, סיכום שנה והזרעה של כוונות חדשות.
+        </p>
+        <p>
+          בקורס נצעד יחד לילה אחר לילה, מתוך חיבור לדינמיקה של התקופה, עבודה תודעתית, מדיטציה, כתיבה והקשבה לקול הפנימי – כדי לפתוח את השנה מתוך בהירות, נוכחות ואמון.
+        </p>
+      </div>
+    </section>
+
+    <section id="program">
+      <div class="card">
+        <h2>מה מחכה לנו במסע</h2>
+        <ul class="feature-list">
+          <li><strong>ליווי יומיומי לאורך 12 הלילות:</strong> מפגש ומסע ממוקד לכל אחד מ-12 הלילות, המחבר בין איכות הזמן לבין התהליך האישי שלך.</li>
+          <li><strong>כלים מעשיים להתבוננות והתמרה:</strong> תרגולי מודעות, התבוננות בחלומות ובסימנים, כתיבה רפלקטיבית ועבודה רגשית-תודעתית בגישת לוגיקת הלב.</li>
+          <li><strong>קהילה תומכת ומרחב בטוח:</strong> תהליך משותף המאפשר להעמיק, לשתף ולהחזיק רצף כוונה לאורך ימי המעבר של השנה.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="audience">
+      <div class="card">
+        <h2>למי הקורס מתאים</h2>
+        <div class="grid-2">
+          <div class="card-soft">
+            <h3>מחפשי עומק וקצב פנימי</h3>
+            <p>
+              למי שמרגיש צורך לעצור את המרוץ היומיומי, לסכם את מה שנאסף בשנה החולפת ולהיכנס לשנה החדשה מתוך הקשבה ולא מתוך דחיפות.
+            </p>
+          </div>
+          <div class="card-soft">
+            <h3>ממשיכי דרך ומתרגלים חדשים</h3>
+            <p>
+              מתאים הן למי שכבר מכיר את עולם לוגיקת הלב והעבודה התודעתית והן למי שמבקש להתנסות לראשונה במסגרת מובנית ומכילה.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="registration">
+      <div class="card">
+        <h2>הרשמה והשקעה בקורס</h2>
+        <div class="pricing-banner">
+          מחירי הרשמה מוקדמת בתוקף עד ה-12.12 (לאחר מכן המחיר עולה ב-150 ₪).
+        </div>
+
+        <div class="price-grid">
+          <div class="price-box">
+            <div>
+              <h3>תשלום מלא</h3>
+              <div class="price-amount">1,790 ₪</div>
+              <p class="price-note">
+                העברה באמצעות ביט או פייבוקס למספר <strong>052-5531155</strong>.
+              </p>
+            </div>
+            <a class="btn btn-secondary" href="https://wa.me/972525531155?text=%D7%94%D7%99%D7%99%20%D7%A8%D7%95%D7%91%D7%A8%D7%98%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%AA%D7%A9%D7%9C%D7%95%D7%9D%20%D7%9E%D7%9C%D7%90%20%D7%9C%D7%A7%D7%95%D7%A8%D7%A1%2012%20%D7%94%D7%9C%D7%99%D7%9C%D7%95%D7%AA%20%D7%94%D7%A7%D7%93%D7%95%D7%A9%D7%99%D7%9D" target="_blank" rel="noopener noreferrer">
+              אישור הרשמה בביט / פייבוקס
+            </a>
+          </div>
+
+          <div class="price-box">
+            <div>
+              <h3>פריסה ל-5 תשלומים</h3>
+              <div class="price-amount">379 ₪ / לחודש</div>
+              <p class="price-note">
+                סליקה נוחה ומאובטחת ב-5 תשלומים חודשיים דרך מורנינג.
+              </p>
+            </div>
+            <a class="btn btn-primary" href="https://mrng.to/GQuJOoBDZG" target="_blank" rel="noopener noreferrer">
+              לתשלום ב-5 תשלומים במורנינג
+            </a>
+          </div>
+        </div>
+
+        <div class="benefit-box">
+          <strong>הטבה לחברי קבוצת התרגול השבועית:</strong> הנחה מיוחדת של <strong>300 ₪</strong> (פרטי ההטבה נמסרים בפנייה נפרדת).
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>יש שאלות, התלבטות או רצון לוודא התאמה אישית לפני ההרשמה?</p>
+      <div class="footer-links">
+        <a class="btn btn-whatsapp" href="https://wa.me/972525531155?text=%D7%94%D7%99%D7%99%20%D7%A8%D7%95%D7%91%D7%A8%D7%98%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%95%D7%97%D7%97%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A7%D7%95%D7%A8%D7%A1%2012%20%D7%94%D7%9C%D7%99%D7%9C%D7%95%D7%AA%20%D7%94%D7%A7%D7%93%D7%95%D7%A9%D7%99%D7%9D" target="_blank" rel="noopener noreferrer">
+          שלחו לי הודעת ווצאפ
+        </a>
+        <a class="btn btn-secondary" href="https://www.heart-logic.com">
+          חזרה לעמוד הראשי של לוגיקת הלב
+        </a>
+      </div>
+      <p class="footer-copy">© לוגיקת הלב · כל הזכויות שמורות</p>
+    </div>
+  </footer>
+</body>
+</html>
