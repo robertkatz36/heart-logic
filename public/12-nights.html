@@ -47,6 +47,28 @@
             background-color: rgba(255, 255, 255, 0.65);
             border: 1px solid rgba(74, 124, 140, 0.16);
         }
+/* הבלטת צבע עדינה סביב מילות מפתח ללא הדגשת Bold */
+     .soft-pill-obstacle {
+         background-color: rgba(244, 198, 218, 0.42);
+         border: 1px solid rgba(214, 152, 180, 0.32);
+         color: #2c4a52;
+         padding: 1px 8px;
+         border-radius: 999px;
+         display: inline-block;
+         margin: 1px 1px;
+         font-weight: 400;
+     }
+     .soft-pill-quality {
+         background-color: rgba(196, 232, 240, 0.55);
+         border: 1px solid rgba(114, 172, 188, 0.34);
+         color: #244754;
+         padding: 1px 8px;
+         border-radius: 999px;
+         display: inline-block;
+         margin: 1px 1px;
+         font-weight: 400;
+     }
+        
     </style>
 </head>
 <body class="font-sans antialiased selection:bg-[#244754] selection:text-white min-h-screen flex flex-col">
@@ -116,14 +138,15 @@
                     <span class="text-[#4a7c8c] font-bold text-lg leading-7 select-none">&#9670;</span>
                     <span>הכנה ותרגול התעוררות לאלמנטים ולסוגי האתר השונים.</span>
                 </li>
-                <li class="soft-item-card rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
-                    <span class="text-[#4a7c8c] font-bold text-lg leading-7 select-none">&#9670;</span>
-                    <span>מפגש עם 12 מכשולי התודעה: במהלך 12 הלילות נעבור דרך הטעויות/סטיות והמבחנים של נפש האדם (כגון: אשליה, אנוכיות, ערפול, שקר, קרקור העורב, תשוקה נמוכה, התכחשות למוסרי, סילוף) – ונלמד להתמיר אותם.</span>
-                </li>
-                <li class="soft-item-card rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
-                    <span class="text-[#4a7c8c] font-bold text-lg leading-7 select-none">&#9670;</span>
-                    <span>התעוררות אל 12 האיכויות הרוחניות: כל התמרה נפשית מעוררת איכויות מוסריות/רוחניות כגון – פליאה והתמסרות, רוח השלום והמרפא, הקריאה הפנימית, המושיע, הגואל ועד לגילוי הלוגוס והמתגבר על המוות.</span>
-                </li>
+            <li class="soft-item-card rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+                 <span class="text-[#4a7c8c] font-bold text-lg leading-7 select-none">&#9670;</span>
+                 <span>מפגש עם 12 מכשולי התודעה: במהלך 12 הלילות נעבור דרך הטעויות/סטיות והמבחנים של נפש האדם (כגון: <span class="soft-pill-obstacle">אשליה</span>, <span class="soft-pill-obstacle">אנוכיות</span>, <span class="soft-pill-obstacle">ערפול</span>, <span class="soft-pill-obstacle">שקר</span>, <span class="soft-pill-obstacle">קרקור העורב</span>, <span class="soft-pill-obstacle">תשוקה נמוכה</span>, <span class="soft-pill-obstacle">התכחשות למוסרי</span>, <span class="soft-pill-obstacle">סילוף</span>) – ונלמד להתמיר אותם.</span>
+             </li>
+             <li class="soft-item-card rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+                 <span class="text-[#4a7c8c] font-bold text-lg leading-7 select-none">&#9670;</span>
+                 <span>התעוררות אל 12 האיכויות הרוחניות: כל התמרה נפשית מעוררת איכויות מוסריות/רוחניות כגון – <span class="soft-pill-quality">פליאה והתמסרות</span>, <span class="soft-pill-quality">רוח השלום והמרפא</span>, <span class="soft-pill-quality">הקריאה הפנימית</span>, <span class="soft-pill-quality">המושיע</span>, <span class="soft-pill-quality">הגואל</span> ועד ל<span class="soft-pill-quality">גילוי הלוגוס</span> ו<span class="soft-pill-quality">המתגבר על המוות</span>.</span>
+             </li>    
+            </li>
             </ul>
         </section>
 
