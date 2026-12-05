@@ -1,1 +1,108 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>12 הלילות הקדושים – מסע של התמרה והתעוררות התודעה | לוגיקת הלב</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink-deep: #1d4e63;
+      --ink-body: #234756;
+      --ink-muted: #4b7485;
+      --accent-teal: #27788e;
+      --accent-rose: #9c4e6b;
+      --surface-card: rgba(255, 255, 255, 0.72);
+      --surface-soft: rgba(255, 255, 255, 0.56);
+      --border-soft: rgba(29, 78, 99, 0.14);
+      --radius-lg: 22px;
+      --radius-md: 15px;
+      --shadow-soft: 0 12px 34px rgba(34, 66, 84, 0.08);
+    }
 
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Assistant', sans-serif;
+      color: var(--ink-body);
+      line-height: 1.72;
+      font-size: 17px;
+      min-height: 100vh;
+      background-color: #f6f4e4;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(246, 240, 198, 0.95) 0%, rgba(246, 240, 198, 0) 44%),
+        radial-gradient(circle at 86% 18%, rgba(244, 198, 218, 0.88) 0%, rgba(244, 198, 218, 0) 46%),
+        radial-gradient(circle at 22% 76%, rgba(182, 224, 236, 0.92) 0%, rgba(182, 224, 236, 0) 48%),
+        radial-gradient(circle at 78% 72%, rgba(214, 198, 238, 0.86) 0%, rgba(214, 198, 238, 0) 50%),
+        linear-gradient(135deg, #f7f4e6 0%, #d8eef4 42%, #f5d8e5 74%, #e5dcf3 100%);
+      background-attachment: fixed;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Top Navigation */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.62);
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .topbar-inner {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 12px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand-link {
+      font-family: 'Frank Ruhl Libre', serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--ink-deep);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-btn {
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(29, 78, 99, 0.22);
+      background: rgba(255, 255, 255,
