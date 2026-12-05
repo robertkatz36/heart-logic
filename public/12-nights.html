@@ -1,515 +1,279 @@
 <!DOCTYPE html>
-<html lang="he" dir="rtl">
+<html lang="he" dir="rtl" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>12 הלילות הקדושים – מסע של התמרה והתעוררות התודעה | לוגיקת הלב</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Frank+Ruhl+Libre:wght@400;500;700&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --ink-deep: #1d4e63;
-      --ink-body: #234756;
-      --ink-muted: #4b7485;
-      --accent-teal: #27788e;
-      --accent-rose: #9c4e6b;
-      --surface-card: rgba(255, 255, 255, 0.72);
-      --surface-soft: rgba(255, 255, 255, 0.56);
-      --border-soft: rgba(29, 78, 99, 0.14);
-      --radius-lg: 22px;
-      --radius-md: 15px;
-      --shadow-soft: 0 12px 34px rgba(34, 66, 84, 0.08);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: 'Assistant', sans-serif;
-      color: var(--ink-body);
-      line-height: 1.72;
-      font-size: 17px;
-      min-height: 100vh;
-      background-color: #f6f4e4;
-      background-image:
-        radial-gradient(circle at 12% 10%, rgba(246, 240, 198, 0.95) 0%, rgba(246, 240, 198, 0) 44%),
-        radial-gradient(circle at 86% 18%, rgba(244, 198, 218, 0.88) 0%, rgba(244, 198, 218, 0) 46%),
-        radial-gradient(circle at 22% 76%, rgba(182, 224, 236, 0.92) 0%, rgba(182, 224, 236, 0) 48%),
-        radial-gradient(circle at 78% 72%, rgba(214, 198, 238, 0.86) 0%, rgba(214, 198, 238, 0) 50%),
-        linear-gradient(135deg, #f7f4e6 0%, #d8eef4 42%, #f5d8e5 74%, #e5dcf3 100%);
-      background-attachment: fixed;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 0 22px;
-    }
-
-    /* Top Navigation */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      background: rgba(255, 255, 255, 0.62);
-      border-bottom: 1px solid var(--border-soft);
-    }
-
-    .topbar-inner {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 12px 22px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .brand-link {
-      font-family: 'Frank Ruhl Libre', serif;
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--ink-deep);
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .nav-btn {
-      font-size: 0.92rem;
-      font-weight: 600;
-      padding: 7px 14px;
-      border-radius: 999px;
-      border: 1px solid rgba(29, 78, 99, 0.22);
-      background: rgba(255, 255, 255, 0.72);
-      color: var(--ink-deep);
-      transition: all 0.2s ease;
-    }
-
-    .nav-btn:hover {
-      background: #ffffff;
-      transform: translateY(-1px);
-    }
-
-    .nav-btn.primary {
-      background: var(--ink-deep);
-      color: #ffffff;
-      border-color: var(--ink-deep);
-    }
-
-    .nav-btn.primary:hover {
-      background: var(--accent-teal);
-      border-color: var(--accent-teal);
-    }
-
-    /* Hero */
-    .hero {
-      padding: 64px 0 36px;
-      text-align: center;
-    }
-
-    .hero-eyebrow {
-      display: inline-block;
-      font-size: 0.95rem;
-      font-weight: 600;
-      letter-spacing: 0.03em;
-      color: var(--accent-teal);
-      background: rgba(255, 255, 255, 0.65);
-      border: 1px solid var(--border-soft);
-      padding: 6px 16px;
-      border-radius: 999px;
-      margin-bottom: 18px;
-    }
-
-    h1 {
-      font-family: 'Frank Ruhl Libre', serif;
-      font-size: clamp(2.3rem, 5.2vw, 3.55rem);
-      font-weight: 500;
-      line-height: 1.2;
-      color: var(--ink-deep);
-      margin-bottom: 14px;
-    }
-
-    .hero-subtitle {
-      font-size: clamp(1.15rem, 2.4vw, 1.45rem);
-      font-weight: 400;
-      color: var(--accent-teal);
-      margin-bottom: 24px;
-    }
-
-    .dates-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: var(--surface-card);
-      border: 1px solid var(--border-soft);
-      box-shadow: var(--shadow-soft);
-      padding: 10px 22px;
-      border-radius: 999px;
-      font-size: 1.02rem;
-      font-weight: 600;
-      color: var(--ink-deep);
-      margin-bottom: 28px;
-    }
-
-    .hero-cta-group {
-      display: flex;
-      justify-content: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-top: 6px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 24px;
-      border-radius: 999px;
-      font-size: 1rem;
-      font-weight: 600;
-      cursor: pointer;
-      border: none;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
-    }
-
-    .btn:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(29, 78, 99, 0.14);
-    }
-
-    .btn-primary {
-      background: var(--ink-deep);
-      color: #ffffff;
-    }
-
-    .btn-secondary {
-      background: rgba(255, 255, 255, 0.82);
-      color: var(--ink-deep);
-      border: 1px solid rgba(29, 78, 99, 0.25);
-    }
-
-    .btn-whatsapp {
-      background: #1f7a5c;
-      color: #ffffff;
-    }
-
-    /* Sections & Cards */
-    section {
-      padding: 22px 0;
-    }
-
-    .card {
-      background: var(--surface-card);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-lg);
-      padding: 32px 30px;
-      box-shadow: var(--shadow-soft);
-    }
-
-    .card-soft {
-      background: var(--surface-soft);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-md);
-      padding: 20px 22px;
-    }
-
-    h2 {
-      font-family: 'Frank Ruhl Libre', serif;
-      font-size: clamp(1.55rem, 3vw, 2.05rem);
-      font-weight: 500;
-      color: var(--ink-deep);
-      margin-bottom: 16px;
-      line-height: 1.3;
-    }
-
-    h3 {
-      font-family: 'Frank Ruhl Libre', serif;
-      font-size: 1.25rem;
-      font-weight: 700;
-      color: var(--ink-deep);
-      margin-bottom: 8px;
-    }
-
-    p + p {
-      margin-top: 12px;
-    }
-
-    .feature-list {
-      list-style: none;
-      display: grid;
-      gap: 14px;
-      margin-top: 14px;
-    }
-
-    .feature-list li {
-      position: relative;
-      padding-right: 24px;
-      color: var(--ink-body);
-    }
-
-    .feature-list li::before {
-      content: "•";
-      position: absolute;
-      right: 4px;
-      top: -1px;
-      color: var(--accent-teal);
-      font-size: 1.35rem;
-      line-height: 1.5;
-    }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-      margin-top: 14px;
-    }
-
-    /* Pricing */
-    .pricing-banner {
-      background: linear-gradient(120deg, rgba(255, 255, 255, 0.82), rgba(232, 246, 250, 0.78));
-      border: 1px solid rgba(39, 120, 142, 0.25);
-      border-radius: var(--radius-md);
-      padding: 16px 20px;
-      margin-bottom: 20px;
-      color: var(--ink-deep);
-      font-weight: 600;
-    }
-
-    .price-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-      margin-top: 12px;
-    }
-
-    .price-box {
-      background: rgba(255, 255, 255, 0.8);
-      border: 1px solid var(--border-soft);
-      border-radius: var(--radius-md);
-      padding: 24px 22px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .price-amount {
-      font-family: 'Frank Ruhl Libre', serif;
-      font-size: 2rem;
-      font-weight: 700;
-      color: var(--ink-deep);
-      margin: 6px 0;
-    }
-
-    .price-note {
-      font-size: 0.94rem;
-      color: var(--ink-muted);
-    }
-
-    .benefit-box {
-      margin-top: 18px;
-      padding: 18px 22px;
-      border-radius: var(--radius-md);
-      background: rgba(248, 226, 236, 0.55);
-      border: 1px solid rgba(156, 78, 107, 0.2);
-      color: var(--ink-deep);
-    }
-
-    /* Footer */
-    footer {
-      margin-top: 34px;
-      padding: 36px 0 54px;
-      text-align: center;
-      border-top: 1px solid var(--border-soft);
-      background: rgba(255, 255, 255, 0.45);
-      backdrop-filter: blur(8px);
-    }
-
-    .footer-links {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
-      margin-top: 18px;
-    }
-
-    .footer-copy {
-      margin-top: 18px;
-      font-size: 0.92rem;
-      color: var(--ink-muted);
-    }
-
-    @media (max-width: 720px) {
-      .grid-2,
-      .price-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .card {
-        padding: 24px 20px;
-      }
-
-      .hero {
-        padding-top: 44px;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12 הלילות הקדושים – קורס מקוון | לוגיקת הלב</title>
+    <!-- טעינת גופנים עבריים עדינים ונקיים -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;500;600;700&family=Frank+Ruhl+Libre:wght@400;500;600&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- טעינת Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Assistant', 'Heebo', 'sans-serif'],
+                        serif: ['Frank Ruhl Libre', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* רקע צבעי מים פסטלי זוהר בהתאמה מלאה לתמונת לוח השנה לנפש */
+        body {
+            background-color: #f4f7f8;
+            background-image:
+                radial-gradient(at 0% 0%, #fcf7d8 0px, transparent 58%),
+                radial-gradient(at 100% 0%, #fad8e6 0px, transparent 58%),
+                radial-gradient(at 0% 100%, #cceef5 0px, transparent 58%),
+                radial-gradient(at 100% 100%, #e4d8f5 0px, transparent 58%),
+                linear-gradient(135deg, #fdfae6 0%, #eef7fa 50%, #f5e6f2 100%);
+            background-attachment: fixed;
+            color: #2c4a52;
+        }
+        /* כרטיסי זכוכית חלבית רכה מעל רקע צבעי המים */
+        .watercolor-glass {
+            background-color: rgba(255, 255, 255, 0.72);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.85);
+            box-shadow: 0 12px 35px -10px rgba(44, 74, 82, 0.08);
+        }
+        .soft-item-card {
+            background-color: rgba(255, 255, 255, 0.65);
+            border: 1px solid rgba(74, 124, 140, 0.16);
+        }
+    </style>
 </head>
-<body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand-link" href="https://www.heart-logic.com">
-        <span>לוגיקת הלב</span>
-      </a>
-      <nav class="nav-actions" aria-label="ניווט ראשי">
-        <a class="nav-btn" href="https://www.heart-logic.com">חזרה לעמוד הראשי</a>
-        <a class="nav-btn" href="#about">על המסע</a>
-        <a class="nav-btn" href="#program">מה מחכה לך</a>
-        <a class="nav-btn primary" href="#registration">להרשמה</a>
-      </nav>
-    </div>
-  </header>
+<body class="font-sans antialiased selection:bg-[#244754] selection:text-white min-h-screen flex flex-col">
 
-  <main class="container">
-    <section class="hero">
-      <div class="hero-eyebrow">קורס עומק חווייתי · 12 מפגשים</div>
-      <h1>12 הלילות הקדושים</h1>
-      <p class="hero-subtitle">מסע של התמרה, התבוננות והתעוררות התודעה</p>
-      <div class="dates-pill">25.12.2026 – 5.1.2027</div>
-
-      <div class="hero-cta-group">
-        <a class="btn btn-primary" href="#registration">להרשמה והבטחת מקום</a>
-        <a class="btn btn-secondary" href="#program">לפרטי התוכנית</a>
-      </div>
-    </section>
-
-    <section id="about">
-      <div class="card">
-        <h2>הזמנה למרחב פנימי עמוק בין השנים</h2>
-        <p>
-          הימים שבין חג המולד לתחילת השנה האזרחית נחשבים במסורת הרוחנית והאנתרופוסופית ל"12 הלילות הקדושים" – חלון זמן מיוחד של שקט, התבוננות פנימית, סיכום שנה והזרעה של כוונות חדשות.
-        </p>
-        <p>
-          בקורס נצעד יחד לילה אחר לילה, מתוך חיבור לדינמיקה של התקופה, עבודה תודעתית, מדיטציה, כתיבה והקשבה לקול הפנימי – כדי לפתוח את השנה מתוך בהירות, נוכחות ואמון.
-        </p>
-      </div>
-    </section>
-
-    <section id="program">
-      <div class="card">
-        <h2>מה מחכה לנו במסע</h2>
-        <ul class="feature-list">
-          <li><strong>ליווי יומיומי לאורך 12 הלילות:</strong> מפגש ומסע ממוקד לכל אחד מ-12 הלילות, המחבר בין איכות הזמן לבין התהליך האישי שלך.</li>
-          <li><strong>כלים מעשיים להתבוננות והתמרה:</strong> תרגולי מודעות, התבוננות בחלומות ובסימנים, כתיבה רפלקטיבית ועבודה רגשית-תודעתית בגישת לוגיקת הלב.</li>
-          <li><strong>קהילה תומכת ומרחב בטוח:</strong> תהליך משותף המאפשר להעמיק, לשתף ולהחזיק רצף כוונה לאורך ימי המעבר של השנה.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="audience">
-      <div class="card">
-        <h2>למי הקורס מתאים</h2>
-        <div class="grid-2">
-          <div class="card-soft">
-            <h3>מחפשי עומק וקצב פנימי</h3>
-            <p>
-              למי שמרגיש צורך לעצור את המרוץ היומיומי, לסכם את מה שנאסף בשנה החולפת ולהיכנס לשנה החדשה מתוך הקשבה ולא מתוך דחיפות.
-            </p>
-          </div>
-          <div class="card-soft">
-            <h3>ממשיכי דרך ומתרגלים חדשים</h3>
-            <p>
-              מתאים הן למי שכבר מכיר את עולם לוגיקת הלב והעבודה התודעתית והן למי שמבקש להתנסות לראשונה במסגרת מובנית ומכילה.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="registration">
-      <div class="card">
-        <h2>הרשמה והשקעה בקורס</h2>
-        <div class="pricing-banner">
-          מחירי הרשמה מוקדמת בתוקף עד ה-12.12 (לאחר מכן המחיר עולה ב-150 ₪).
-        </div>
-
-        <div class="price-grid">
-          <div class="price-box">
-            <div>
-              <h3>תשלום מלא</h3>
-              <div class="price-amount">1,790 ₪</div>
-              <p class="price-note">
-                העברה באמצעות ביט או פייבוקס למספר <strong>052-5531155</strong>.
-              </p>
-            </div>
-            <a class="btn btn-secondary" href="https://wa.me/972525531155?text=%D7%94%D7%99%D7%99%20%D7%A8%D7%95%D7%91%D7%A8%D7%98%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%AA%D7%A9%D7%9C%D7%95%D7%9D%20%D7%9E%D7%9C%D7%90%20%D7%9C%D7%A7%D7%95%D7%A8%D7%A1%2012%20%D7%94%D7%9C%D7%99%D7%9C%D7%95%D7%AA%20%D7%94%D7%A7%D7%93%D7%95%D7%A9%D7%99%D7%9D" target="_blank" rel="noopener noreferrer">
-              אישור הרשמה בביט / פייבוקס
-            </a>
-          </div>
-
-          <div class="price-box">
-            <div>
-              <h3>פריסה ל-5 תשלומים</h3>
-              <div class="price-amount">379 ₪ / לחודש</div>
-              <p class="price-note">
-                סליקה נוחה ומאובטחת ב-5 תשלומים חודשיים דרך מורנינג.
-              </p>
-            </div>
-            <a class="btn btn-primary" href="https://mrng.to/GQuJOoBDZG" target="_blank" rel="noopener noreferrer">
-              לתשלום ב-5 תשלומים במורנינג
-            </a>
-          </div>
-        </div>
-
-        <div class="benefit-box">
-          <strong>הטבה לחברי קבוצת התרגול השבועית:</strong> הנחה מיוחדת של <strong>300 ₪</strong> (פרטי ההטבה נמסרים בפנייה נפרדת).
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container">
-      <p>יש שאלות, התלבטות או רצון לוודא התאמה אישית לפני ההרשמה?</p>
-      <div class="footer-links">
-        <a class="btn btn-whatsapp" href="https://wa.me/972525531155?text=%D7%94%D7%99%D7%99%20%D7%A8%D7%95%D7%91%D7%A8%D7%98%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%95%D7%97%D7%97%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A7%D7%95%D7%A8%D7%A1%2012%20%D7%94%D7%9C%D7%99%D7%9C%D7%95%D7%AA%20%D7%94%D7%A7%D7%93%D7%95%D7%A9%D7%99%D7%9D" target="_blank" rel="noopener noreferrer">
-          שלחו לי הודעת ווצאפ
+    <!-- ניווט עליון עדין -->
+    <nav aria-label="ניווט מהיר" class="max-w-4xl w-full mx-auto px-4 sm:px-6 pt-5 pb-2 flex flex-col sm:flex-row items-center justify-between gap-3 text-sm">
+        <a href="https://www.heart-logic.com" class="inline-flex items-center gap-2 font-medium text-[#2c4a52] hover:text-[#4a7c8c] tracking-wide transition">
+            <span>&rarr;</span>
+            <span>חזרה לאתר הראשי | לוגיקת הלב</span>
         </a>
-        <a class="btn btn-secondary" href="https://www.heart-logic.com">
-          חזרה לעמוד הראשי של לוגיקת הלב
-        </a>
-      </div>
-      <p class="footer-copy">© לוגיקת הלב · כל הזכויות שמורות</p>
+        <div class="flex items-center gap-2.5">
+            <a href="#program" class="px-3.5 py-1.5 rounded-full bg-white/70 hover:bg-white border border-[#4a7c8c]/25 text-[#2c4a52] font-medium transition">
+                עיקרי התוכנית
+            </a>
+            <a href="#registration" class="px-4 py-1.5 rounded-full bg-[#244754] hover:bg-[#1e3b47] text-white font-semibold shadow-sm transition">
+                פרטים והרשמה
+            </a>
+        </div>
+    </nav>
+
+    <!-- חלק פתיחה מרכזי -->
+    <header class="max-w-4xl w-full mx-auto px-4 sm:px-6 pt-10 pb-8 text-center">
+        <h1 class="text-4xl sm:text-6xl font-light text-[#2c4a52] tracking-tight mb-3">
+            12 הלילות הקדושים
+        </h1>
+        <p class="text-xl sm:text-2xl font-medium text-[#4a7c8c] mb-5">
+            קורס מקוון
+        </p>
+        <div class="inline-block px-5 py-2 rounded-full bg-white/75 border border-white shadow-sm text-[#2c4a52] text-base sm:text-lg font-medium">
+            קורס מדיטציה מעשי | 25 בדצמבר – 6 בינואר
+        </div>
+    </header>
+
+    <!-- גוף העמוד -->
+    <main class="max-w-4xl w-full mx-auto px-4 sm:px-6 py-4 space-y-8 flex-grow">
+
+        <!-- כרטיס ציטוט רודולף שטיינר -->
+        <section aria-label="ציטוט מתוך GA127" class="watercolor-glass rounded-3xl p-6 sm:p-9 text-center">
+            <blockquote class="max-w-3xl mx-auto space-y-4">
+                <p class="text-lg sm:text-xl text-[#244754] italic leading-relaxed font-normal">
+                    "...כדי שיוכל האדם להתעמק ב-12 הכוחות האוניברסליים של הקוסמוס, ניצבים 12 הלילות הקדושים בין חג המולד לבין החג של שלושת המלכים ב-6 בינואר... כאילו באים לומר: 'חוו את כל עומקו של חג המולד, אך אז, במהלך 12 הלילות הקדושים, השקיעו את עצמכם בסודות המקודשים ביותר של הקוסמוס! – כלומר בארץ היקום, שממנה ירד הכריסטוס אל האדמה.'"
+                </p>
+                <footer class="text-sm sm:text-base text-[#4a7c8c] font-medium">
+                    (חג המולד – חג של השראה, ברלין 21.12.1911 GA127)
+                </footer>
+            </blockquote>
+        </section>
+
+        <!-- להפוך את 12 הלילות הקדושים למסע של התמרה -->
+        <section class="watercolor-glass rounded-3xl p-6 sm:p-9 space-y-4">
+            <h2 class="text-2xl sm:text-3xl font-semibold text-[#2c4a52]">
+                להפוך את 12 הלילות הקדושים למסע של התמרה
+            </h2>
+            <p class="text-base sm:text-lg text-[#2c4a52]/95 leading-relaxed">
+                בתקופה המיוחדת של השנה, ב-12 הלילות שאחרי חג המולד, ניתנת לנו הזדמנות ייחודית להתבוננות פנימית ולקתרזיס של הנפש. הקורס מציע מפת דרכים ייחודית המבוססת על מדיטציית השכבות והקתרזיס – תהליך מובנה להתגברות על מכשולי הנפש והתעוררות אל העולם האלמנטרי, העולם האתרי והעולם המוסרי.
+            </p>
+        </section>
+
+        <!-- עיקרי התוכנית והמבנה הלימודי -->
+        <section id="program" class="watercolor-glass rounded-3xl p-6 sm:p-9 space-y-5">
+            <h2 class="text-2xl sm:text-3xl font-semibold text-[#2c4a52]">
+                עיקרי התוכנית והמבנה הלימודי:
+            </h2>
+
+            <ul class="space-y-3.5 text-base sm:text-lg text-[#2c4a52] leading-relaxed">
+                <li class="soft-item-card rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+                    <span class="text-[#4a7c8c] font-bold text-lg leading-7 select-none">&#9670;</span>
+                    <span>הכנה ותרגול התעוררות לאלמנטים ולסוגי האתר השונים.</span>
+                </li>
+                <li class="soft-item-card rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+                    <span class="text-[#4a7c8c] font-bold text-lg leading-7 select-none">&#9670;</span>
+                    <span>מפגש עם 12 מכשולי התודעה: במהלך 12 הלילות נעבור דרך הטעויות/סטיות והמבחנים של נפש האדם (כגון: אשליה, אנוכיות, ערפול, שקר, קרקור העורב, תשוקה נמוכה, התכחשות למוסרי, סילוף) – ונלמד להתמיר אותם.</span>
+                </li>
+                <li class="soft-item-card rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+                    <span class="text-[#4a7c8c] font-bold text-lg leading-7 select-none">&#9670;</span>
+                    <span>התעוררות אל 12 האיכויות הרוחניות: כל התמרה נפשית מעוררת איכויות מוסריות/רוחניות כגון – פליאה והתמסרות, רוח השלום והמרפא, הקריאה הפנימית, המושיע, הגואל ועד לגילוי הלוגוס והמתגבר על המוות.</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- מה תתרגלו בקורס? -->
+        <section class="watercolor-glass rounded-3xl p-6 sm:p-9 space-y-5">
+            <h2 class="text-2xl sm:text-3xl font-semibold text-[#2c4a52]">
+                מה תתרגלו בקורס?
+            </h2>
+
+            <ul class="space-y-3.5 text-base sm:text-lg text-[#2c4a52] leading-relaxed">
+                <li class="soft-item-card rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+                    <span class="text-[#4a7c8c] font-bold text-lg leading-7 select-none">&#9670;</span>
+                    <span>הרצאות, הנחיית מדיטציה בכל מפגש, התעוררות וקתרזיס, מעבר בין מחווה זכרית (מארס) לנקבית (מרקור).</span>
+                </li>
+                <li class="soft-item-card rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+                    <span class="text-[#4a7c8c] font-bold text-lg leading-7 select-none">&#9670;</span>
+                    <span>עבודה אישית לילה לאחר לילה: הנחיה ממוקדת להתבוננות ועבודה פנימית עבור כל אחד מ-12 הלילות.</span>
+                </li>
+                <li class="soft-item-card rounded-2xl p-4 sm:p-5 flex items-start gap-3.5">
+                    <span class="text-[#4a7c8c] font-bold text-lg leading-7 select-none">&#9670;</span>
+                    <span>מעטפת תומכת: קבוצת וואטסאפ, לשאלות ותמיכה אישית שוטפת במהלך הקורס. המפגשים יוקלטו.</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- בלוק תאריכים, מחירים, הרשמה ותשלום בגוון טורקיז-נייבי עמוק והרמוני -->
+        <section id="registration" class="bg-[#244754] text-white rounded-3xl p-6 sm:p-10 shadow-lg space-y-8">
+            <!-- תאריכים והיקף -->
+            <div class="text-center space-y-2.5 border-b border-white/15 pb-7">
+                <p class="text-lg sm:text-xl font-bold">
+                    תאריכים ושעות: החל מיום שישי ה 25.12 עד יום שלישי ה 5.1.27
+                </p>
+                <p class="text-base sm:text-lg text-[#d6edf2]">
+                    נפגשים כל יום בשעות 19:30 – 22:00
+                </p>
+                <p class="text-sm sm:text-base text-[#bce0e8]">
+                    סה"כ 12 מפגשים של כשעתיים וחצי כל יום – כ 26 שעות קורס.
+                </p>
+            </div>
+
+            <!-- מחירי הרשמה מוקדמת -->
+            <div class="bg-[#1e3b47] border border-white/15 rounded-2xl p-5 sm:p-7 text-center space-y-2.5">
+                <div class="inline-block px-4 py-1 rounded-full bg-[#fdf6d6] text-[#244754] text-xs sm:text-sm font-bold">
+                    מחירי הרשמה מוקדמת (עד ה-12.12):
+                </div>
+                <p class="text-xl sm:text-2xl font-bold text-[#fdf6d6] pt-1">
+                    מחיר הקורס: 1,790 ש"ח (או 379 ש"ח לחודש ב-5 תשלומים)
+                </p>
+                <p class="text-sm sm:text-base text-[#d6edf2]">
+                    לאחר ה-12.12 המחיר עולה ב-150 ש"ח (1,940 ש"ח).
+                </p>
+            </div>
+
+            <!-- כפתור הרשמה ושיחת התאמה -->
+            <div class="bg-white/10 border border-white/20 rounded-2xl p-6 text-center space-y-4">
+                <p class="text-base sm:text-lg font-semibold text-white">
+                    ההרשמה לקורס מותנית בשיחת התאמה – כאן נרשמים:
+                </p>
+                <div>
+                    <a href="https://chat.whatsapp.com/Bt9r0qW4P95F0N63KBNzTn" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 rounded-xl bg-[#fdf6d6] hover:bg-[#f7ecc0] text-[#244754] font-bold text-base sm:text-lg shadow-md transition">
+                        להרשמה ושיחת התאמה בוואטסאפ
+                    </a>
+                </div>
+            </div>
+
+            <!-- אפשרויות תשלום (מורנינג + ביט/פייבוקס) -->
+            <div class="bg-[#1e3b47] border border-white/15 rounded-2xl p-6 space-y-5">
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <div class="text-center sm:text-right">
+                        <h3 class="text-base sm:text-lg font-bold text-white">
+                            תשלום באשראי בפריסה ל-5 תשלומים
+                        </h3>
+                        <p class="text-xs sm:text-sm text-[#bce0e8]">
+                            סליקה מאובטחת באמצעות מערכת מורנינג
+                        </p>
+                    </div>
+                    <a id="morning-payment-link" href="https://mrng.to/GQuJOoBDZG" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto text-center px-6 py-3 rounded-xl bg-[#4a7c8c] hover:bg-[#578f9f] text-white font-bold text-sm sm:text-base shadow-sm transition">
+                        לתשלום באשראי (5 תשלומים) – מורנינג
+                    </a>
+                </div>
+
+                <div class="border-t border-white/15 pt-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-right">
+                    <p class="text-sm sm:text-base text-[#e6f4f7] leading-relaxed">
+                        לתשלום בתשלום אחד (1,790 ש"ח): ניתן לשלם בביט או בפייבוקס למספר <strong dir="ltr" class="text-[#fdf6d6]">052-5531155</strong> (לאחר שיחת ההתאמה).
+                    </p>
+                    <button type="button" onclick="copyPhoneNumber()" class="shrink-0 px-4 py-2 rounded-lg bg-white/10 hover:bg-white/20 border border-white/25 text-white text-xs sm:text-sm font-medium transition">
+                        העתק מספר (052-5531155)
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- פוטר תחתון תואם בגוון כחול-טורקיז עמוק וכפתור שלחו לי הודעת ווצאפ -->
+    <footer class="bg-[#1e3b47] text-white py-10 px-4 sm:px-6 mt-10 border-t border-white/15">
+        <div class="max-w-4xl mx-auto text-center space-y-4">
+            <p class="text-xs sm:text-sm text-[#bce0e8] tracking-wide">
+                אימון וליווי רוחני | הרצאות וסדנאות התפתחות | קורסי מדיטציה | ברוח האנתרופוסופיה
+            </p>
+            <div class="text-base sm:text-lg font-semibold text-white">
+                רוברט כץ | <span dir="ltr">052-5531155</span> | <a href="https://www.heart-logic.com" class="underline decoration-[#bce0e8]/60 hover:text-[#fdf6d6] transition" dir="ltr">www.heart-logic.com</a>
+            </div>
+            <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a href="https://wa.me/972525531155" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-white hover:bg-[#eef7fa] text-[#244754] font-bold text-sm sm:text-base shadow-md transition">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                    </svg>
+                    <span>שלחו לי הודעת ווצאפ</span>
+                </a>
+                <a href="https://www.heart-logic.com" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-white/10 hover:bg-white/20 border border-white/25 text-white font-semibold text-sm sm:text-base transition">
+                    <span>חזרה לעמוד הראשי</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- תיבת משוב צפה -->
+    <div id="toast-message" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-[#244754] text-white border border-white/25 px-5 py-3 rounded-xl shadow-lg text-sm sm:text-base font-medium text-center max-w-md">
     </div>
-  </footer>
+
+    <script>
+        function showToast(text) {
+            const toast = document.getElementById('toast-message');
+            toast.textContent = text;
+            toast.classList.remove('hidden');
+            clearTimeout(window.toastTimer);
+            window.toastTimer = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 3500);
+        }
+
+        function copyPhoneNumber() {
+            const tempInput = document.createElement('input');
+            tempInput.value = '0525531155';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast('המספר 052-5531155 הועתק ללוח.');
+        }
+
+        function handleMorningClick(event) {
+            const link = document.getElementById('morning-payment-link');
+            const href = link.getAttribute('href');
+            if (!href || href === '#morning-payment-link' || href === '#') {
+                event.preventDefault();
+                showToast('כאן יש להדביק את קישור הסליקה הישיר ממערכת מורנינג.');
+            }
+        }
+    </script>
 </body>
 </html>
