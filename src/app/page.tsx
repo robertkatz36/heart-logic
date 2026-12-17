@@ -121,18 +121,8 @@ export default function HomePage() {
         <div className="relative z-[2]">
           <Hero />
 
-          {/* כפתור 12 הלילות הקדושים - מעל כפתור לוח השנה לנפש */}
-          <div className="flex justify-center pb-4 -mt-8">
-            <a 
-              href="/12-nights-3.html" 
-              className="bg-[#8ecae6] hover:bg-[#219ebc] text-[#023047] font-bold py-4 px-10 rounded-full shadow-lg transition-all transform hover:scale-105 text-center text-xl border-2 border-white"
-            >
-              להרשמה ופרטים: מיני-קורס 12 הלילות הקדושים
-            </a>
-          </div>
-
           {/* הכפתור בתכלת עדין - הוספה בלבד ללא שינוי שאר הקוד */}
-          <div className="flex justify-center pb-12">
+          <div className="flex justify-center pb-12 -mt-8">
             <a 
               href="/luach.html" 
               className="bg-[#8ecae6] hover:bg-[#219ebc] text-[#023047] font-bold py-4 px-10 rounded-full shadow-lg transition-all transform hover:scale-105 text-center text-xl border-2 border-white"
